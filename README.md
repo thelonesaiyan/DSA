@@ -11,3 +11,8 @@
 1. [Two Sum](hashing/TwoSum.java)
 2. [Valid Anagram](hashing/ValidAnagram.java)
 3. [Group Anagrams](hashing/GroupAnagrams.java)
+4. [Longest Consecutive Sequence](hashing/LongestConsecutive.java)
+
+## Sliding Window
+1. [Max Sum Sub Array](slidingwindow/MaxSumSubarray.java)
+2. [Longest Unique SubString](slidingwindow/LongestUniqueSubstring.java)
